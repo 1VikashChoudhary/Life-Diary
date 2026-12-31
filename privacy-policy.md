@@ -1,7 +1,7 @@
 # Privacy Policy for Life Diary
 
-**Effective Date:** 22 April 2026  
-**Version:** 2
+**Effective Date:** 30 December 2026<br />
+**Version:** 3
 
 Life Diary respects your privacy. This Privacy Policy explains what information the app uses and how your diary data is stored, backed up, and synced.
 
@@ -37,7 +37,7 @@ Life Diary may request device permissions to provide app features:
 - **Microphone:** Used only when you record voice notes.
 - **Notifications:** Used only for optional diary reminders.
 - **Location:** Used only if you choose to add location information to an entry.
-- **Internet:** Used for optional Google sign-in, Google Drive backup, restore, and sync.
+- **Internet:** Used for optional Google sign-in, Drive backup, restore, sync, place lookup and weather.
 
 You can deny optional permissions, but some related features may not work.
 
@@ -65,13 +65,21 @@ By using Google Drive sync, you also agree to Google’s applicable terms and pr
 
 https://policies.google.com/privacy
 
+### Places and weather
+
+When you add a place or enable automatic location tags, Life Diary can use Google Play services for device location and Android geocoding to look up names and coordinates. Your device's geocoding provider may receive search text or coordinates. Precise coordinates can be saved with your entry and included in backups.
+
+If you enable Include weather, Life Diary sends coordinates rounded to one decimal place to Open-Meteo to obtain the temperature and conditions. Open-Meteo receives your IP address and may keep troubleshooting logs containing coordinates for up to 90 days. You can turn off weather and automatic location tags separately in Settings. Weather data from <a href="https://open-meteo.com/">Open-Meteo</a> is rounded and displayed with symbols under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. See <a href="https://open-meteo.com/en/terms">Open-Meteo terms and privacy</a>.
+
 ## 8. Data control and deletion
 
 You can stop cloud features at any time by signing out in the app.
 
 You can delete local app data by clearing app data or uninstalling the app from your device.
 
-You can delete Life Diary backup/sync files from your Google Drive account.
+Recently Deleted retains entries for the configured period. Delete Forever removes entry content from the current diary immediately. A deletion record remains for synchronization. Unused attachment files and drafts can remain on the device until removed. Other devices and previous backups, exported files and Drive revisions may retain earlier copies. Changing your password applies to newly verified backups. Older copies retain their previous protection.
+
+Drive sync keeps versioned backups and attachment files in hidden app storage in your Google account until you remove the app data. Signing out stops future sync on this device. To remove cloud history, first disable sync on all devices and save a verified offline password-protected copy if needed. In Google Drive settings, use Manage apps to delete Life Diary's hidden app data. This can also remove the secret required to recover local Google-only ZIPs.
 
 You can revoke Life Diary’s Google account access from your Google Account security settings.
 
@@ -102,8 +110,8 @@ If you have questions about this Privacy Policy, contact:
 
 # Terms of Service for Life Diary
 
-**Effective Date:** 22 April 2026  
-**Version:** 2
+**Effective Date:** 30 December 2026<br />
+**Version:** 3
 
 By using Life Diary, you agree to these Terms of Service.
 
